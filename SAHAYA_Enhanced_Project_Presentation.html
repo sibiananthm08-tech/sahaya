@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f8fc">
+<title>SAHAYA — Cognitive independence, thoughtfully designed</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--ink:#10172a;--muted:#69738a;--blue:#5578e8;--cyan:#8bdcf0;--line:#e7eaf2;--paper:#f7f8fc;--white:#fff;--lav:#eef1ff;--shadow:0 24px 70px rgba(34,51,94,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:20;background:rgba(247,248,252,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(220,225,238,.7)}.brand{font:800 21px Manrope;letter-spacing:.15em}.brand span{color:var(--blue)}.navlinks{display:flex;gap:27px;color:#64708a;font-size:13px}.navlinks a:hover{color:var(--blue)}.navcta,.btn{border:0;border-radius:999px;padding:12px 19px;background:var(--ink);color:white;font-weight:600;font-size:13px;cursor:pointer;transition:.25s}.navcta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px #18264b24}.menu{display:none;background:none;border:0;font-size:24px}
+.hero{padding:86px 0 90px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 77% 38%,#e6edff 0,transparent 40%),linear-gradient(135deg,#fbfcff,#f2f5ff 70%,#f9fbff)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:45px}.eyebrow{display:inline-flex;gap:9px;align-items:center;color:#5574d8;background:#edf1ff;border:1px solid #dce4ff;border-radius:30px;padding:8px 13px;font-size:11px;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:#6686ee;box-shadow:0 0 0 5px #6686ee20}.hero h1{font:800 clamp(54px,7vw,88px)/.98 Manrope;letter-spacing:-.065em;margin:24px 0 18px}.hero h1 em{font-style:normal;color:var(--blue)}.lead{font-size:17px;line-height:1.8;color:var(--muted);max-width:550px}.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn.secondary{background:white;color:var(--ink);border:1px solid var(--line)}.micro{margin-top:24px;color:#8a93a7;font-size:11px;letter-spacing:.03em}.visual{height:490px;position:relative;display:grid;place-items:center;perspective:1000px}.orbital{position:absolute;width:410px;height:410px;border:1px solid #a9bdf455;border-radius:50%;transform:rotateX(67deg) rotateZ(-18deg);animation:orbit 22s linear infinite}.orbital:before,.orbital:after{content:"";position:absolute;inset:28px;border:1px solid #9ab1ef55;border-radius:50%}.orbital:after{inset:70px}.core{width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#fff 0,#eaf0ff 23%,#cbd8ff 48%,#829ce9 76%,#6680d8 100%);box-shadow:inset -20px -25px 45px #536fc755,0 25px 70px #6e8ce74d,0 0 0 22px #dce5ff70;position:relative;animation:float 6s ease-in-out infinite;transform-style:preserve-3d}.core:before{content:"";position:absolute;inset:23px;border:1px solid #ffffffb8;border-radius:50%;box-shadow:inset 0 0 25px #fff8}.core:after{content:"S";position:absolute;inset:0;display:grid;place-items:center;font:800 76px Manrope;color:#fff;text-shadow:0 4px 18px #4d68bd80}.node{position:absolute;width:48px;height:48px;border-radius:16px;background:#fff;box-shadow:0 14px 35px #526ba52b;display:grid;place-items:center;color:#5b77d7;font-size:20px;animation:float 5s ease-in-out infinite}.n1{top:60px;left:15%}.n2{right:7%;top:130px;animation-delay:-2s}.n3{bottom:65px;left:20%;animation-delay:-1s}.n4{bottom:60px;right:15%;animation-delay:-3s}.floatlabel{position:absolute;background:#ffffffd9;backdrop-filter:blur(12px);border:1px solid #fff;border-radius:14px;padding:12px 15px;box-shadow:var(--shadow);font-size:11px;color:#68748b}.floatlabel b{display:block;color:var(--ink);font-size:13px;margin-bottom:3px}.fl1{top:38px;right:4%}.fl2{bottom:35px;left:2%}@keyframes orbit{to{transform:rotateX(67deg) rotateZ(342deg)}}@keyframes float{50%{transform:translateY(-12px) rotateY(8deg)}} 
+section{padding:100px 0}.section-head{max-width:700px;margin-bottom:48px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--blue);font-weight:700}.section-head h2{font:700 clamp(34px,4.5vw,54px)/1.12 Manrope;letter-spacing:-.045em;margin:13px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:15px}.problem{background:#fff}.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.quote-panel{background:linear-gradient(145deg,#edf1ff,#f8faff);border-radius:28px;padding:38px;min-height:310px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.quote-panel:after{content:"“";position:absolute;right:20px;top:-55px;font:250px Georgia;color:#d6defa}.quote-panel blockquote{font:600 28px/1.35 Manrope;letter-spacing:-.03em;margin:0;position:relative;z-index:1}.quote-panel small{color:#74809b;position:relative;z-index:1}.pain-list{display:grid;gap:19px}.pain{display:flex;gap:15px;align-items:flex-start}.iconbox{width:42px;height:42px;flex:none;border-radius:14px;background:#eff2ff;color:#5977df;display:grid;place-items:center;font-size:18px}.pain b{display:block;font:700 15px Manrope;margin:1px 0 5px}.pain p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
+.solution{background:linear-gradient(180deg,#f7f8fc,#f0f3ff)}.engine{background:#111a31;color:white;border-radius:30px;padding:38px;display:grid;grid-template-columns:.8fr 1.2fr;gap:25px;overflow:hidden;position:relative;box-shadow:var(--shadow)}.engine:before{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:#536fd82b;filter:blur(70px);right:-120px;top:-170px}.engine-copy{position:relative;z-index:1}.engine h3{font:700 30px/1.2 Manrope;letter-spacing:-.04em;margin:12px 0}.engine p{color:#b9c3dc;line-height:1.8;font-size:13px}.engine .kicker{color:#a8bcff}.graph{min-height:300px;position:relative;display:grid;place-items:center}.graph svg{position:absolute;width:100%;height:100%;inset:0;overflow:visible}.graph line{stroke:#8099ec;stroke-width:1.5;stroke-dasharray:5 6;opacity:.65}.graph-node{position:absolute;z-index:2;border:1px solid #ffffff30;background:#263454;color:white;padding:12px 15px;border-radius:14px;font-size:12px;box-shadow:0 10px 30px #0003;cursor:pointer;transition:.25s}.graph-node:hover,.graph-node.active{background:#526fda;transform:scale(1.06)}.gcenter{background:#fff;color:#26365e;font-weight:700;border:0;padding:18px 21px;border-radius:18px}.gpeople{top:8%;left:8%}.gplaces{top:12%;right:8%}.gevents{bottom:9%;left:8%}.groutines{bottom:7%;right:7%}.gcenter{top:42%;left:42%}.graph-hint{position:absolute;bottom:-4px;left:0;color:#aeb9d4;font-size:10px}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:white;border:1px solid var(--line);border-radius:22px;padding:25px;min-height:220px;transition:.3s;position:relative;overflow:hidden}.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d5defb}.feature .num{font-size:11px;color:#8a96b1;font-weight:700;letter-spacing:.12em}.feature .feat-icon{width:46px;height:46px;border-radius:15px;background:#eff2ff;display:grid;place-items:center;color:#5877dd;font-size:21px;margin:19px 0}.feature h3{font:700 17px Manrope;margin:0 0 9px}.feature p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.demo{background:#fff}.demo-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;align-items:center}.phone-wrap{display:grid;place-items:center;min-height:510px;background:radial-gradient(circle,#e7edff,transparent 68%);border-radius:30px}.phone{width:255px;height:490px;border:8px solid #1d263b;border-radius:38px;background:#f9faff;box-shadow:0 30px 70px #34456b30;overflow:hidden;position:relative}.phone-top{height:26px;background:#1d263b;width:95px;border-radius:0 0 15px 15px;margin:auto}.app{padding:20px 16px}.apphead{display:flex;justify-content:space-between;align-items:center;font:800 15px Manrope}.hello{font:700 23px Manrope;margin:27px 0 5px}.sub{color:#7a849b;font-size:10px}.memory-card{margin-top:18px;padding:15px;border-radius:17px;background:linear-gradient(140deg,#e8edff,#f5f7ff);font-size:11px;color:#66728d}.memory-card b{display:block;color:#1b2742;font-size:13px;margin:7px 0}.wave{display:flex;gap:4px;align-items:center;height:45px;margin-top:12px}.wave i{width:4px;border-radius:9px;background:#718be7;animation:wave 1s ease-in-out infinite alternate}.wave i:nth-child(3n){animation-delay:.3s}.wave i:nth-child(2n){animation-delay:.5s}@keyframes wave{to{height:7px}}.task{display:flex;justify-content:space-between;background:white;border:1px solid #edf0f7;padding:11px;border-radius:12px;margin-top:8px;font-size:10px;color:#55617a}.task strong{color:#526fd8}.demo-copy h3{font:700 30px Manrope;letter-spacing:-.04em}.demo-copy p{color:var(--muted);font-size:14px;line-height:1.8}.demo-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tab{border:1px solid var(--line);background:white;border-radius:30px;padding:10px 14px;color:#68748a;font-size:12px;cursor:pointer}.tab.active{background:#edf1ff;border-color:#d8e0ff;color:#4d6bd2;font-weight:700}.tabcontent{margin-top:18px;background:#f5f7ff;border-radius:16px;padding:18px;color:#5f6b84;font-size:13px;line-height:1.7;min-height:82px}
+.capabilities{background:#f0f3ff}.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cap{background:#fff;border-radius:18px;padding:22px}.cap span{font-size:21px}.cap h4{font:700 14px Manrope;margin:13px 0 6px}.cap p{font-size:12px;color:var(--muted);line-height:1.6;margin:0}
+.arch{background:#fff}.architecture{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;align-items:stretch}.arch-card{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fbfcff}.arch-card.primary{background:#111a31;color:white;border:0}.arch-card h4{font:700 14px Manrope;margin:12px 0 8px}.arch-card p{font-size:12px;line-height:1.7;color:#77829a;margin:0}.arch-card.primary p{color:#b8c4df}.arch-icon{font-size:22px}.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.pill{font-size:11px;padding:9px 12px;border:1px solid var(--line);border-radius:30px;background:#fff;color:#5d6a84}
+.impact{background:linear-gradient(135deg,#f3f5ff,#eaf0ff)}.impact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.impact-list{display:grid;gap:12px}.impact-item{display:flex;gap:12px;align-items:center;background:#ffffffb8;padding:15px;border-radius:14px;font-size:13px;color:#53617b}.check{width:25px;height:25px;border-radius:50%;background:#e3ebff;color:#5374df;display:grid;place-items:center;flex:none}.privacy-card{background:#111a31;color:white;border-radius:25px;padding:30px;box-shadow:var(--shadow)}.privacy-card h3{font:700 24px Manrope}.privacy-card p{color:#b9c3dc;font-size:13px;line-height:1.8}.privacy-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.privacy-tags span{font-size:10px;border:1px solid #ffffff2b;padding:8px 10px;border-radius:30px;color:#d5def3}
+.roadmap{background:#fff}.roadmap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.road{border:1px solid var(--line);border-radius:19px;padding:23px}.road small{color:#5976d8;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:10px}.road h3{font:700 17px Manrope;margin:12px 0}.road p{color:var(--muted);font-size:12px;line-height:1.7}
+footer{background:#111a31;color:white;padding:75px 0 35px}.footer-inner{display:flex;justify-content:space-between;gap:30px;align-items:flex-end}.footer-title{font:800 clamp(42px,7vw,76px)/1 Manrope;letter-spacing:-.06em;margin:15px 0}.footer-title span{color:#91a8ff}.footer-note{max-width:390px;color:#aeb9d2;font-size:13px;line-height:1.8}.footline{border-top:1px solid #ffffff20;margin-top:55px;padding-top:20px;color:#8290ad;font-size:11px;display:flex;justify-content:space-between;gap:20px}.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.progress{height:3px;position:fixed;top:0;left:0;background:#6785e8;z-index:40;width:0}.backtop{position:fixed;bottom:22px;right:22px;border:0;border-radius:50%;width:42px;height:42px;background:#fff;color:#526fd8;box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:.25s}.backtop.show{opacity:1;pointer-events:auto}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;padding:20px 25px;background:#fff;flex-direction:column;box-shadow:var(--shadow)}.navlinks.open{display:flex}.menu{display:block}.navcta{display:none}.hero-grid,.problem-grid,.engine,.demo-grid,.impact-grid{grid-template-columns:1fr}.hero{padding-top:55px}.visual{height:390px}.orbital{width:330px;height:330px}.core{width:175px;height:175px}.core:after{font-size:62px}.feature-grid,.cap-grid,.roadmap-grid{grid-template-columns:repeat(2,1fr)}.architecture{grid-template-columns:1fr 1fr}.footer-inner{display:block}.footer-note{margin-top:22px}}
+@media(max-width:560px){.wrap{width:min(100% - 32px,1160px)}section{padding:72px 0}.hero h1{font-size:56px}.lead{font-size:15px}.visual{height:330px}.orbital{width:275px;height:275px}.core{width:145px;height:145px}.node{width:39px;height:39px}.fl1,.fl2{font-size:9px}.feature-grid,.cap-grid,.roadmap-grid,.architecture{grid-template-columns:1fr}.engine{padding:25px}.graph{min-height:280px}.graph-node{font-size:10px;padding:10px}.gcenter{left:39%}.phone-wrap{min-height:470px}.footer-title{font-size:51px}.footline{display:block;line-height:2}}
+
+/* Motion polish */
+.reveal{opacity:0;transform:translateY(26px) scale(.985);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0) scale(1)}
+.feature,.cap,.arch-card,.road,.privacy-card,.quote-panel{will-change:transform}
+.feature:after,.cap:after{content:"";position:absolute;inset:-1px;background:linear-gradient(115deg,transparent 25%,#ffffffa8 48%,transparent 68%);transform:translateX(-130%);transition:transform .8s;pointer-events:none}
+.feature:hover:after,.cap:hover:after{transform:translateX(130%)}
+.graph line{animation:dashFlow 8s linear infinite}
+@keyframes dashFlow{to{stroke-dashoffset:-88}}
+.core{animation:float 6s ease-in-out infinite,coreGlow 5s ease-in-out infinite}
+@keyframes coreGlow{50%{box-shadow:inset -20px -25px 45px #536fc755,0 28px 85px #6e8ce77a,0 0 0 32px #dce5ff45}}
+.node{transition:transform .35s}
+.node:hover{transform:translateY(-8px) scale(1.12)}
+.demo-flow{background:linear-gradient(180deg,#f4f6ff,#fff);position:relative;overflow:hidden}
+.demo-flow:before,.demo-flow:after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;filter:blur(70px);pointer-events:none}
+.demo-flow:before{background:#dfe7ff;left:-190px;top:15%}.demo-flow:after{background:#e8f8ff;right:-190px;bottom:0}
+.flow-layout{position:relative;z-index:1;display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:center}
+.flow-steps{display:grid;gap:12px}
+.flow-step{display:flex;gap:15px;align-items:flex-start;text-align:left;border:1px solid #e5e9f4;background:#ffffffc9;border-radius:18px;padding:17px;cursor:pointer;transition:.3s}
+.flow-step:hover{transform:translateX(5px);border-color:#cbd6fb;box-shadow:0 12px 30px #526ba514}
+.flow-step.active{background:#fff;border-color:#9eb2f2;box-shadow:0 14px 35px #526ba51c}
+.step-no{width:34px;height:34px;flex:none;border-radius:12px;background:#edf1ff;color:#5877dc;display:grid;place-items:center;font:800 13px Manrope}
+.flow-step.active .step-no{background:#5877dc;color:#fff}
+.flow-step b{display:block;font:700 14px Manrope;margin:1px 0 5px}
+.flow-step small{display:block;color:#78839a;font-size:12px;line-height:1.55}
+.flow-stage{background:#111a31;border-radius:30px;padding:25px;box-shadow:0 28px 75px #18264b26;min-height:500px;position:relative;overflow:hidden}
+.flow-stage:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:#5b79e933;filter:blur(65px);right:-100px;top:-130px}
+.stage-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;color:#dce4ff;font:700 12px Manrope;letter-spacing:.08em}
+.stage-status{color:#aebeff;font-size:10px;letter-spacing:.12em}
+.stage-phone{position:relative;z-index:1;width:min(100%,300px);min-height:395px;margin:25px auto 0;background:#f9faff;border:7px solid #26324d;border-radius:31px;padding:20px 17px;color:#17213a;box-shadow:0 22px 45px #0003;animation:phoneFloat 5s ease-in-out infinite}
+@keyframes phoneFloat{50%{transform:translateY(-7px)}}
+.stage-notch{width:82px;height:15px;border-radius:0 0 12px 12px;background:#26324d;margin:-20px auto 17px}
+.stage-brand{display:flex;justify-content:space-between;font:800 13px Manrope;color:#26365e}
+.stage-screen-title{font:800 21px/1.2 Manrope;margin:24px 0 6px;letter-spacing:-.04em}
+.stage-muted{font-size:10px;color:#7d879d;line-height:1.6}
+.stage-panel{margin-top:18px;background:#edf1ff;border:1px solid #e0e7ff;border-radius:16px;padding:15px;font-size:11px;color:#68748d;line-height:1.65;animation:screenIn .45s ease both}
+.stage-panel strong{display:block;color:#26365e;font:700 13px Manrope;margin:4px 0}
+.stage-action{display:inline-flex;margin-top:14px;border:0;border-radius:20px;background:#5877dc;color:white;padding:10px 14px;font-size:10px;font-weight:700}
+.stage-progress{height:4px;background:#34415e;border-radius:8px;margin-top:22px;overflow:hidden;position:relative;z-index:1}
+.stage-progress span{display:block;height:100%;background:#91a9ff;width:25%;transition:width .45s}
+.stage-caption{position:relative;z-index:1;color:#aeb9d4;text-align:center;font-size:10px;margin-top:12px}
+@keyframes screenIn{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+.memory-chip{display:inline-block;background:#fff;border:1px solid #e2e7f5;border-radius:20px;padding:6px 9px;margin:4px 3px 0 0;font-size:9px;color:#62708d}
+.voice-orb{width:78px;height:78px;border-radius:50%;margin:16px auto;background:radial-gradient(circle at 35% 25%,#fff,#dbe4ff 45%,#8199e9);box-shadow:0 0 0 9px #e7ecff,0 10px 30px #6c83d633;animation:voicePulse 2s ease-in-out infinite}
+@keyframes voicePulse{50%{box-shadow:0 0 0 16px #e7ecff80,0 10px 35px #6c83d655;transform:scale(1.04)}}
+.flow-controls{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px}
+.flow-controls button{border:1px solid #536386;background:#263653;color:#fff;border-radius:30px;padding:10px 15px;font-size:11px;cursor:pointer;transition:.2s}
+.flow-controls button:hover{background:#526fda}
+.flow-controls button:disabled{opacity:.35;cursor:not-allowed}
+@media(max-width:850px){.flow-layout{grid-template-columns:1fr}.flow-stage{min-height:480px}}
+@media(max-width:560px){.flow-stage{padding:18px;min-height:465px}.stage-phone{min-height:380px}.flow-step{padding:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+/* SAHAYA refinement: consistent alignment, ambient characters and smooth motion */
+:root{scroll-behavior:smooth}
+body{letter-spacing:-.008em}
+p{ text-wrap:pretty }
+.section-head{margin-inline:auto; text-align:center}
+.section-head p{margin-inline:auto; max-width:660px}
+.kicker{line-height:1.5}
+h1,h2,h3,h4{ text-wrap:balance }
+section{scroll-margin-top:84px}
+.reveal{will-change:opacity,transform}
+.ambient-field{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.ambient-char{position:absolute;display:grid;place-items:center;width:42px;height:42px;border:1px solid #ffffffb8;border-radius:15px;background:#ffffff70;backdrop-filter:blur(8px);color:#6f88df;font:700 19px Manrope;box-shadow:0 12px 35px #667fc51c;animation:characterDrift 8s ease-in-out infinite}
+.ambient-char:nth-child(1){left:5%;top:18%;animation-delay:-1s}
+.ambient-char:nth-child(2){left:47%;top:9%;animation-delay:-4s}
+.ambient-char:nth-child(3){right:5%;top:28%;animation-delay:-2s}
+.ambient-char:nth-child(4){left:12%;bottom:12%;animation-delay:-5s}
+.ambient-char:nth-child(5){right:14%;bottom:10%;animation-delay:-3s}
+.ambient-char:nth-child(6){right:36%;top:62%;animation-delay:-6s}
+@keyframes characterDrift{0%,100%{transform:translate3d(0,0,0) rotate(-5deg)}50%{transform:translate3d(9px,-20px,0) rotate(8deg)}}
+.workflow-module{background:linear-gradient(145deg,#f7f8ff,#edf3ff 58%,#f9fbff);position:relative;overflow:hidden}
+.workflow-module:before,.workflow-module:after{content:"";position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.workflow-module:before{width:340px;height:340px;background:#dce6ff;left:-170px;top:12%}
+.workflow-module:after{width:380px;height:380px;background:#dff7fa;right:-190px;bottom:0}
+.workflow-shell{position:relative;z-index:1;background:#fff;border:1px solid #e5eaf7;border-radius:30px;padding:28px;box-shadow:0 28px 80px #344b8512}
+.workflow-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:25px}
+.workflow-topline span{font-size:10px;font-weight:800;letter-spacing:.14em;color:#7180a2}
+.workflow-live{display:flex;align-items:center;gap:8px;color:#4d70d7!important;letter-spacing:.08em!important}
+.workflow-live i{width:7px;height:7px;border-radius:50%;background:#6d8be9;box-shadow:0 0 0 5px #6d8be91c;animation:livePulse 1.8s infinite}
+@keyframes livePulse{50%{box-shadow:0 0 0 9px #6d8be900}}
+.workflow-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:stretch}
+.workflow-rail{display:grid;gap:9px;align-content:start}
+.workflow-item{display:flex;gap:13px;align-items:center;text-align:left;width:100%;padding:13px 15px;border:1px solid #e9edf6;border-radius:16px;background:#fbfcff;color:#25314c;cursor:pointer;transition:transform .28s,border-color .28s,background .28s,box-shadow .28s}
+.workflow-item:hover{transform:translateX(5px);border-color:#cbd7fb;box-shadow:0 12px 25px #506cb315}
+.workflow-item.active{background:#edf2ff;border-color:#9eb4f4;box-shadow:0 12px 28px #506cb31c}
+.workflow-index{width:34px;height:34px;display:grid;place-items:center;flex:none;border-radius:12px;background:#fff;color:#6882df;font:800 12px Manrope;box-shadow:0 4px 12px #425b9910}
+.workflow-item.active .workflow-index{background:#5b78dc;color:#fff}
+.workflow-item b{display:block;font:700 13px Manrope;margin-bottom:3px}
+.workflow-item small{display:block;font-size:10px;line-height:1.45;color:#7a849b}
+.workflow-detail{min-height:430px;position:relative;overflow:hidden;border-radius:24px;padding:28px;background:#111a31;color:#fff}
+.workflow-detail:before{content:"";position:absolute;width:280px;height:280px;right:-90px;top:-120px;border-radius:50%;background:#5e7ce84a;filter:blur(55px)}
+.workflow-detail:after{content:"";position:absolute;width:190px;height:190px;left:-95px;bottom:-100px;border-radius:50%;background:#66d5df22;filter:blur(45px)}
+.workflow-detail-inner{position:relative;z-index:1}
+.workflow-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#aebeff;font-size:10px;font-weight:700;letter-spacing:.12em}
+.workflow-symbol{width:66px;height:66px;margin:25px 0 18px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(145deg,#fff,#dce6ff);color:#5976d7;font-size:29px;box-shadow:0 12px 32px #0003;animation:symbolBob 3.8s ease-in-out infinite}
+@keyframes symbolBob{50%{transform:translateY(-7px) rotate(4deg)}}
+.workflow-detail h3{font:800 clamp(23px,3vw,31px)/1.15 Manrope;letter-spacing:-.04em;margin:0 0 10px}
+.workflow-detail p{max-width:560px;color:#c0cbe2;font-size:13px;line-height:1.75;margin:0}
+.workflow-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.workflow-tags span{padding:8px 11px;border:1px solid #ffffff27;border-radius:30px;background:#ffffff0b;color:#dbe4ff;font-size:10px}
+.workflow-output{margin-top:20px;padding:14px 16px;border-radius:15px;background:#ffffff10;border:1px solid #ffffff20;color:#dce5ff;font-size:11px;line-height:1.65}
+.workflow-output b{display:block;color:#fff;font:700 11px Manrope;margin-bottom:4px}
+.workflow-footer{display:flex;align-items:center;gap:14px;margin-top:23px}
+.workflow-progress{height:5px;flex:1;border-radius:8px;background:#34415e;overflow:hidden}
+.workflow-progress span{display:block;height:100%;width:12.5%;border-radius:8px;background:linear-gradient(90deg,#7d9aff,#8de0ec);transition:width .5s cubic-bezier(.2,.7,.2,1)}
+.workflow-count{color:#aebeff;font-size:10px;font-variant-numeric:tabular-nums}
+.workflow-controls{display:flex;justify-content:space-between;gap:10px;margin-top:17px}
+.workflow-controls button{border:1px solid #536386;background:#263653;color:#fff;border-radius:30px;padding:10px 15px;font-size:11px;cursor:pointer;transition:.22s}
+.workflow-controls button:hover{background:#5877dc;transform:translateY(-2px)}
+.workflow-controls button:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.workflow-detail .workflow-enter{animation:workflowEnter .42s cubic-bezier(.2,.7,.2,1) both}
+@keyframes workflowEnter{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:none}}
+@media(max-width:850px){.workflow-grid{grid-template-columns:1fr}.workflow-rail{grid-template-columns:1fr 1fr}.workflow-detail{min-height:390px}.workflow-shell{padding:20px}}
+@media(max-width:560px){.workflow-rail{grid-template-columns:1fr}.workflow-item{padding:11px}.workflow-detail{padding:22px;min-height:420px}.workflow-topline{align-items:flex-start;flex-direction:column}.ambient-char{width:32px;height:32px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.ambient-char,.workflow-symbol{animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="nav"><div class="wrap" style="display:flex;align-items:center;justify-content:space-between;width:100%"><a class="brand" href="#home">SA<span>H</span>AYA</a><nav class="navlinks" id="navlinks"><a href="#problem">The challenge</a><a href="#engine">Our engine</a><a href="#features">Features</a><a href="#complete-workflow">Workflow</a><a href="#technology">Technology</a><a href="#impact">Our impact</a></nav><a class="navcta" href="#vision">Explore the vision ↗</a><button class="menu" id="menu" aria-label="Open menu">☰</button></div></header>
+<main>
+<section class="hero" id="home"><div class="ambient-field" aria-hidden="true"><span class="ambient-char">✧</span><span class="ambient-char">⌁</span><span class="ambient-char">◌</span><span class="ambient-char">♡</span><span class="ambient-char">✳</span><span class="ambient-char">⌖</span></div><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow"><i class="dot"></i> Personal cognitive assistance</div><h1>Memory,<br><em>made</em> meaningful.</h1><p class="lead">An intelligent personal memory companion that helps people navigate everyday life with greater confidence, connection and independence.</p><div class="hero-actions"><a class="btn" href="#engine">Discover SAHAYA ↗</a><a class="btn secondary" href="#features">Explore capabilities</a></div><div class="micro">A HUMAN-CENTRED AI CONCEPT · MOBILE-FIRST · PRIVACY-CONSCIOUS</div></div><div class="visual reveal"><div class="orbital"></div><div class="core"></div><div class="node n1">⌁</div><div class="node n2">◉</div><div class="node n3">⌖</div><div class="node n4">✳</div><div class="floatlabel fl1"><b>Connected memories</b>People · Places · Moments</div><div class="floatlabel fl2"><b>Personal, contextual support</b>One conversation at a time</div></div></div></section>
+<section class="problem" id="problem"><div class="wrap problem-grid"><div class="quote-panel reveal"><blockquote>When remembering becomes difficult, even familiar moments can feel harder to navigate.</blockquote><small>THE EVERYDAY EXPERIENCE OF MEMORY-RELATED CHALLENGES</small></div><div class="reveal"><div class="section-head"><div class="kicker">01 / The challenge</div><h2>Everyday life is built on memory.</h2><p>For people experiencing dementia, memory impairment, age-related cognitive decline or other cognitive difficulties, everyday information can become difficult to recall and organise.</p></div><div class="pain-list"><div class="pain"><div class="iconbox">◷</div><div><b>Remembering the important</b><p>Appointments, events, conversations and daily responsibilities can be easy to lose track of.</p></div></div><div class="pain"><div class="iconbox">⌂</div><div><b>Finding familiar context</b><p>People, places and personal experiences may need gentle, accessible reminders.</p></div></div><div class="pain"><div class="iconbox">↗</div><div><b>Staying independent</b><p>Managing routines and making everyday decisions can require additional support.</p></div></div></div></div></div></section>
+<section class="solution" id="engine"><div class="wrap"><div class="section-head reveal"><div class="kicker">02 / The SAHAYA approach</div><h2>Not another reminder app.<br>A connected memory system.</h2><p>SAHAYA introduces a Personal Cognitive Memory Engine: a structured, user-approved memory profile that connects meaningful information and makes it accessible through natural conversation.</p></div><div class="engine reveal"><div class="engine-copy"><div class="kicker">The intelligence layer</div><h3>Memories become more useful when they connect.</h3><p>Instead of treating every reminder as an isolated item, SAHAYA organises saved information around relationships between people, places, dates, events and routines.</p><p id="graphDescription">Select a node to explore how personal information connects.</p></div><div class="graph"><svg viewBox="0 0 520 300" preserveAspectRatio="none"><line x1="260" y1="150" x2="95" y2="55"/><line x1="260" y1="150" x2="430" y2="60"/><line x1="260" y1="150" x2="100" y2="255"/><line x1="260" y1="150" x2="425" y2="250"/><line x1="95" y1="55" x2="430" y2="60"/><line x1="100" y1="255" x2="425" y2="250"/></svg><button class="graph-node gpeople" data-desc="People can be linked to approved names, relationships, photographs and shared moments.">People</button><button class="graph-node gplaces" data-desc="Places can be associated with saved visits, familiar locations and optional reminders.">Places</button><button class="graph-node gevents" data-desc="Events connect dates, notes, conversations and photos into a personal timeline.">Events</button><button class="graph-node groutines" data-desc="Routines help SAHAYA offer gentle follow-ups when an activity has not been confirmed.">Routines</button><button class="graph-node gcenter active" data-desc="The memory engine connects approved personal information so it can be retrieved by context.">Memory</button><div class="graph-hint">INTERACTIVE MEMORY MAP · SELECT A NODE</div></div></div></div></section>
+<section id="features"><div class="wrap"><div class="section-head reveal"><div class="kicker">03 / What makes it different</div><h2>Thoughtful intelligence.<br>Practical everyday support.</h2><p>Each capability is designed around a simple idea: make relevant personal information easier to capture, connect and retrieve.</p></div><div class="feature-grid">
+<div class="feature reveal"><div class="num">01 / CONNECT</div><div class="feat-icon">◎</div><h3>Cognitive Memory Graph</h3><p>Connects people, places, conversations, events and routines into a structured personal memory profile.</p></div>
+<div class="feature reveal"><div class="num">02 / RECONSTRUCT</div><div class="feat-icon">⌁</div><h3>Personal Timeline</h3><p>Organises approved photos, notes and saved events into meaningful timelines of personal experiences.</p></div>
+<div class="feature reveal"><div class="num">03 / RECALL</div><div class="feat-icon">◌</div><h3>Contextual Memory Recall</h3><p>Answers natural-language questions by retrieving relevant information from confirmed memories.</p></div>
+<div class="feature reveal"><div class="num">04 / SUPPORT</div><div class="feat-icon">◷</div><h3>Routine Intelligence</h3><p>Uses user-approved habits to offer timely prompts and follow-ups for activities that remain unconfirmed.</p></div>
+<div class="feature reveal"><div class="num">05 / RECOGNISE CONTEXT</div><div class="feat-icon">♡</div><h3>Relationship Context</h3><p>Links labelled family photographs with names and relationships, helping users revisit familiar connections.</p></div>
+<div class="feature reveal"><div class="num">06 / COORDINATE</div><div class="feat-icon">⌂</div><h3>Caregiver Connection</h3><p>Permission-based sharing lets authorised caregivers contribute information and coordinate everyday support.</p></div>
+<div class="feature reveal"><div class="num">07 / PERSONALISE</div><div class="feat-icon">☼</div><h3>Adaptive Conversations</h3><p>Adjusts response length, repetition and speaking pace to user preferences for a more comfortable experience.</p></div>
+<div class="feature reveal"><div class="num">08 / PREPARE</div><div class="feat-icon">▦</div><h3>Personal Daily Briefing</h3><p>Brings together upcoming appointments, activities and pending routines in one accessible overview.</p></div>
+<div class="feature reveal"><div class="num">09 / STAY AVAILABLE</div><div class="feat-icon">⌁</div><h3>Offline-First Essentials</h3><p>Keeps selected essential memories, contacts and reminders available locally when connectivity is unavailable.</p></div>
+</div></div></section>
+<section class="demo" id="experience"><div class="wrap"><div class="section-head reveal"><div class="kicker">04 / A glimpse of the experience</div><h2>Designed for a more natural interaction.</h2><p>A calm, voice-first experience reduces the need to navigate complex menus. The following is a conceptual interface preview.</p></div><div class="demo-grid"><div class="phone-wrap reveal"><div class="phone"><div class="phone-top"></div><div class="app"><div class="apphead"><span>SAHAYA</span><span style="color:#6d83d8">◉</span></div><div class="hello">Good morning.</div><div class="sub">Here is your day, at a glance.</div><div class="memory-card">YOUR MEMORY SPACE<b>Would you like to revisit a memory?</b><div class="wave"><i style="height:14px"></i><i style="height:25px"></i><i style="height:34px"></i><i style="height:18px"></i><i style="height:40px"></i><i style="height:23px"></i><i style="height:32px"></i><i style="height:12px"></i><i style="height:27px"></i><i style="height:17px"></i></div><span style="color:#7080a1">Tap to speak · Voice assistant</span></div><div style="font:700 13px Manrope;margin:22px 0 8px">Today's overview</div><div class="task"><span>Morning walk</span><strong>Reminder</strong></div><div class="task"><span>Family call</span><strong>4:00 PM</strong></div><div class="task"><span>Daily medication</span><strong>Scheduled</strong></div><div style="text-align:center;margin-top:22px;color:#8290ad;font-size:9px">Your day, made simpler.</div></div></div></div><div class="demo-copy reveal"><div class="kicker">Explore the experience</div><h3>Support that feels simple, personal and reassuring.</h3><p>SAHAYA brings voice interaction, memory recall and daily planning into one consistent experience. Users can ask questions naturally, review saved information and receive gentle prompts.</p><div class="demo-tabs"><button class="tab active" data-tab="recall">Memory recall</button><button class="tab" data-tab="routine">Daily routine</button><button class="tab" data-tab="care">Caregiver</button></div><div class="tabcontent" id="tabcontent">“Who visited me last Sunday?” SAHAYA searches confirmed, saved events and related details to offer a grounded answer—or explains when the information is unavailable.</div></div></div></div></section>
+
+<section class="demo-flow" id="how-it-works">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">05 / Interactive product walkthrough</div>
+      <h2>See how SAHAYA works.</h2>
+      <p>Follow a simple journey: capture a meaningful moment, confirm it, retrieve it through conversation and receive gentle daily support. Select each step to explore the proposed app experience.</p>
+    </div>
+    <div class="flow-layout">
+      <div class="flow-steps reveal" aria-label="SAHAYA walkthrough steps">
+        <button class="flow-step active" data-step="0"><span class="step-no">01</span><span><b>Capture a memory</b><small>Save a moment using voice, text or a labelled photograph.</small></span></button>
+        <button class="flow-step" data-step="1"><span class="step-no">02</span><span><b>Connect and confirm</b><small>Organise people, places, dates and events into a personal memory.</small></span></button>
+        <button class="flow-step" data-step="2"><span class="step-no">03</span><span><b>Ask naturally</b><small>Ask a question and receive an answer grounded in saved information.</small></span></button>
+        <button class="flow-step" data-step="3"><span class="step-no">04</span><span><b>Get everyday support</b><small>See your day, receive reminders and share selected updates with a caregiver.</small></span></button>
+      </div>
+      <div class="flow-stage reveal">
+        <div class="stage-top"><span>SAHAYA · APP PREVIEW</span><span class="stage-status" id="stageStatus">STEP 01 / 04</span></div>
+        <div class="stage-phone">
+          <div class="stage-notch"></div>
+          <div class="stage-brand"><span>SAHAYA</span><span style="color:#6e85dc">●</span></div>
+          <div id="stageContent" aria-live="polite">
+            <div class="stage-screen-title">Save a moment.</div>
+            <div class="stage-muted">A simple way to keep meaningful moments close.</div>
+            <div class="voice-orb"></div>
+            <div style="text-align:center;font-size:10px;color:#61708e">Listening for a memory…</div>
+            <div class="stage-panel">VOICE NOTE<strong>“My daughter Anu visited this afternoon.”</strong><span>Review before saving</span></div>
+            <span class="memory-chip">Voice capture</span><span class="memory-chip">Photo or note</span>
+          </div>
+        </div>
+        <div class="stage-progress"><span id="stageProgress"></span></div>
+        <div class="stage-caption" id="stageCaption">A memory begins with the user's own words.</div>
+        <div class="flow-controls"><button id="prevStep" disabled>← Previous</button><button id="nextStep">Next step →</button></div>
+      </div>
+    </div>
+    <p class="micro" style="text-align:center;position:relative;z-index:1">INTERACTIVE CONCEPT DEMO · SAMPLE DATA · NOT A CONNECTED OR LIVE MOBILE APP</p>
+  </div>
+</section>
+
+
+<section class="workflow-module" id="complete-workflow">
+  <div class="ambient-field" aria-hidden="true">
+    <span class="ambient-char">✧</span><span class="ambient-char">◉</span><span class="ambient-char">⌁</span>
+    <span class="ambient-char">♡</span><span class="ambient-char">✳</span><span class="ambient-char">⌖</span>
+  </div>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="kicker">06 / Complete project workflow</div>
+      <h2>From a small moment<br>to meaningful assistance.</h2>
+      <p>Explore the complete SAHAYA journey—from personal setup and memory capture to connected recall, daily support and permission-based caregiver collaboration.</p>
+    </div>
+    <div class="workflow-shell reveal">
+      <div class="workflow-topline">
+        <span>SAHAYA · END-TO-END SYSTEM JOURNEY</span>
+        <span class="workflow-live"><i></i> INTERACTIVE MODULE</span>
+      </div>
+      <div class="workflow-grid">
+        <div class="workflow-rail" id="workflowRail" aria-label="Project workflow stages">
+          <button class="workflow-item active" data-workflow="0"><span class="workflow-index">01</span><span><b>Onboarding</b><small>Build a trusted personal profile</small></span></button>
+          <button class="workflow-item" data-workflow="1"><span class="workflow-index">02</span><span><b>Memory capture</b><small>Voice, text, camera and caregiver</small></span></button>
+          <button class="workflow-item" data-workflow="2"><span class="workflow-index">03</span><span><b>AI understanding</b><small>Extract entities and context</small></span></button>
+          <button class="workflow-item" data-workflow="3"><span class="workflow-index">04</span><span><b>Memory engine</b><small>Connect people, places and events</small></span></button>
+          <button class="workflow-item" data-workflow="4"><span class="workflow-index">05</span><span><b>Secure storage</b><small>Save and synchronise approved data</small></span></button>
+          <button class="workflow-item" data-workflow="5"><span class="workflow-index">06</span><span><b>Contextual recall</b><small>Retrieve grounded answers</small></span></button>
+          <button class="workflow-item" data-workflow="6"><span class="workflow-index">07</span><span><b>Daily assistance</b><small>Timelines, routines and reminders</small></span></button>
+          <button class="workflow-item" data-workflow="7"><span class="workflow-index">08</span><span><b>Continuous learning</b><small>Corrections and caregiver updates</small></span></button>
+        </div>
+        <div class="workflow-detail">
+          <div class="workflow-detail-inner workflow-enter" id="workflowDetail" aria-live="polite">
+            <div class="workflow-meta"><span id="workflowStage">STAGE 01 / 08</span><span>SAHAYA SYSTEM</span></div>
+            <div class="workflow-symbol" id="workflowSymbol">✦</div>
+            <h3 id="workflowTitle">User onboarding and personalisation</h3>
+            <p id="workflowDescription">SAHAYA begins by creating a personal space shaped around the user's preferences, important relationships, routines and privacy choices.</p>
+            <div class="workflow-tags" id="workflowTags"><span>Profile</span><span>Language & voice</span><span>Consent</span></div>
+            <div class="workflow-output"><b>STAGE OUTPUT</b><span id="workflowOutput">A personalised profile and permission settings that form the foundation for trusted assistance.</span></div>
+            <div class="workflow-footer"><div class="workflow-progress"><span id="workflowProgress"></span></div><span class="workflow-count" id="workflowCount">01 / 08</span></div>
+            <div class="workflow-controls"><button id="workflowPrev" disabled>← Previous</button><button id="workflowNext">Next stage →</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="micro" style="text-align:center;position:relative;z-index:1">SELECT ANY STAGE · USE NEXT / PREVIOUS · SAMPLE PROJECT WORKFLOW</p>
+  </div>
+</section>
+
+<section class="capabilities"><div class="wrap"><div class="section-head reveal"><div class="kicker">05 / Smartphone-native</div><h2>Your phone already has the tools.</h2><p>SAHAYA is designed as a mobile-first platform using capabilities already present in modern smartphones. No dedicated hardware is required.</p></div><div class="cap-grid">
+<div class="cap reveal"><span>🎙</span><h4>Microphone</h4><p>Voice-based questions, memory capture and hands-free interaction.</p></div><div class="cap reveal"><span>📷</span><h4>Camera</h4><p>Capture photographs and attach user-approved labels and context.</p></div><div class="cap reveal"><span>⌖</span><h4>Location services</h4><p>Optional location-aware reminders, enabled only with user consent.</p></div><div class="cap reveal"><span>◉</span><h4>Sensors</h4><p>Potential contextual signals for optional assistance, subject to validation and permissions.</p></div><div class="cap reveal"><span>♧</span><h4>Notifications</h4><p>Timely reminders, gentle follow-ups and daily briefings.</p></div><div class="cap reveal"><span>▣</span><h4>Local storage</h4><p>Essential selected information remains accessible offline.</p></div>
+</div></div></section>
+<section class="arch" id="technology"><div class="wrap"><div class="section-head reveal"><div class="kicker">06 / Technology foundation</div><h2>Built for intelligent assistance.</h2><p>A modular architecture connects the mobile experience, conversational AI, structured memory and secure cloud services.</p></div><div class="architecture">
+<div class="arch-card reveal"><div class="arch-icon">▣</div><h4>Mobile experience</h4><p>Flutter application, accessible interface, voice input/output, local database and notifications.</p></div><div class="arch-card primary reveal"><div class="arch-icon">✧</div><h4>AI and memory layer</h4><p>Google Gemini API for conversational understanding, embeddings and semantic retrieval over approved memory records.</p></div><div class="arch-card reveal"><div class="arch-icon">☁</div><h4>Cloud services</h4><p>Firebase Authentication, Firestore, Cloud Functions and secure synchronisation.</p></div>
+</div><div class="stack reveal"><span class="pill">Flutter</span><span class="pill">Google Gemini API</span><span class="pill">Firebase Firestore</span><span class="pill">Firebase Authentication</span><span class="pill">Cloud Functions</span><span class="pill">Speech-to-Text</span><span class="pill">Text-to-Speech</span><span class="pill">Firebase Cloud Messaging</span><span class="pill">Local database</span><span class="pill">Google Cloud</span></div></div></section>
+<section class="impact" id="impact"><div class="wrap impact-grid"><div class="reveal"><div class="section-head"><div class="kicker">07 / Trust and impact</div><h2>Technology should support dignity.</h2><p>SAHAYA is designed to reduce everyday cognitive burden while respecting user choice, privacy and the importance of human support.</p></div><div class="impact-list"><div class="impact-item"><span class="check">✓</span>Consent-based memory collection and sharing</div><div class="impact-item"><span class="check">✓</span>Authorised caregiver roles and access controls</div><div class="impact-item"><span class="check">✓</span>Clear distinction between confirmed and missing information</div><div class="impact-item"><span class="check">✓</span>Editable memories and user/caregiver verification</div><div class="impact-item"><span class="check">✓</span>Essential offline access and accessible interaction</div></div></div><div class="privacy-card reveal"><div class="kicker" style="color:#a8bcff">Designed with care</div><h3>Helpful by design.<br>Careful by default.</h3><p>AI responses should be grounded in saved, verified information. When a detail is missing or uncertain, SAHAYA should say so rather than invent an answer. Users remain in control of what is stored and shared.</p><div class="privacy-tags"><span>USER CONSENT</span><span>PRIVACY CONTROLS</span><span>VERIFIED MEMORY</span><span>HUMAN SUPPORT</span></div></div></div></section>
+<section class="roadmap"><div class="wrap"><div class="section-head reveal"><div class="kicker">08 / Looking ahead</div><h2>A foundation that can grow.</h2><p>Future development can extend SAHAYA's reach while keeping the core experience simple and trustworthy.</p></div><div class="roadmap-grid"><div class="road reveal"><small>Next horizon 01</small><h3>Regional language support</h3><p>Conversational assistance in Tamil and other Indian languages, with voice experiences tuned for accessibility.</p></div><div class="road reveal"><small>Next horizon 02</small><h3>More on-device intelligence</h3><p>Explore local AI capabilities for faster responses, greater privacy and expanded offline functionality.</p></div><div class="road reveal"><small>Next horizon 03</small><h3>Connected everyday living</h3><p>Explore carefully permissioned integrations with smart-home services and broader caregiver workflows.</p></div></div></div></section>
+<section id="vision" style="padding:90px 0 105px"><div class="wrap" style="text-align:center"><div class="eyebrow">The SAHAYA vision</div><h2 style="font:800 clamp(40px,6vw,70px)/1.08 Manrope;letter-spacing:-.06em;max-width:850px;margin:25px auto">A little more support.<br><span style="color:var(--blue)">A lot more independence.</span></h2><p style="max-width:590px;margin:0 auto 28px;color:var(--muted);line-height:1.8">SAHAYA aims to make personal memories easier to access, daily life easier to navigate and meaningful connections easier to maintain.</p><a class="btn" href="#home">Back to the beginning ↑</a></div></section>
+</main>
+<footer><div class="wrap"><div class="footer-inner"><div><div class="brand">SA<span>H</span>AYA</div><div class="footer-title">Remember more.<br><span>Live more.</span></div></div><p class="footer-note">An intelligent personal memory system for cognitive independence. Designed around people, powered by thoughtful technology.</p></div><div class="footline"><span>SAHAYA · HACKATHON CONCEPT PRESENTATION</span><span>Concept proposal — capabilities shown are proposed unless implemented and validated.</span></div></div></footer>
+<button class="backtop" id="backtop" aria-label="Back to top">↑</button>
+<script>
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const progress=document.getElementById('progress'),back=document.getElementById('backtop');window.addEventListener('scroll',()=>{let h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h?scrollY/h*100:0)+'%';back.classList.toggle('show',scrollY>500)});
+back.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+document.getElementById('menu').onclick=()=>document.getElementById('navlinks').classList.toggle('open');
+document.querySelectorAll('.navlinks a').forEach(a=>a.onclick=()=>document.getElementById('navlinks').classList.remove('open'));
+document.querySelectorAll('.graph-node').forEach(b=>b.onclick=()=>{document.querySelectorAll('.graph-node').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('graphDescription').textContent=b.dataset.desc});
+const tabCopy={recall:'“Who visited me last Sunday?” SAHAYA searches confirmed, saved events and related details to offer a grounded answer—or explains when the information is unavailable.',routine:'A simple daily overview brings together scheduled activities and reminders. If an activity has not been confirmed, SAHAYA can offer a gentle follow-up without assuming it was missed.',care:'With permission, an authorised caregiver can add or update selected information and help coordinate support while the user retains control over access.'};
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('tabcontent').textContent=tabCopy[b.dataset.tab]});
+
+const walkthrough = [
+  {
+    status:'STEP 01 / 04',
+    caption:"A memory begins with the user's own words.",
+    content:`<div class="stage-screen-title">Save a moment.</div><div class="stage-muted">A simple way to keep meaningful moments close.</div><div class="voice-orb"></div><div style="text-align:center;font-size:10px;color:#61708e">Listening for a memory…</div><div class="stage-panel">VOICE NOTE<strong>“My daughter Anu visited this afternoon.”</strong><span>Review before saving</span></div><span class="memory-chip">Voice capture</span><span class="memory-chip">Photo or note</span>`
+  },
+  {
+    status:'STEP 02 / 04',
+    caption:'The user reviews the details before they become part of their memory space.',
+    content:`<div class="stage-screen-title">A memory, connected.</div><div class="stage-muted">Review the details SAHAYA understood. Edit anything that is incorrect.</div><div class="stage-panel">NEW MEMORY<strong>Anu visited this afternoon</strong><span>Person · Daughter</span><br><span>Time · Today, afternoon</span><br><span>Source · Voice note</span></div><div style="margin-top:13px"><span class="memory-chip">Anu</span><span class="memory-chip">Family</span><span class="memory-chip">Today</span><span class="memory-chip">Visit</span></div><button class="stage-action">✓ Confirm memory</button>`
+  },
+  {
+    status:'STEP 03 / 04',
+    caption:'Answers are based on confirmed memories; missing details are not invented.',
+    content:`<div class="stage-screen-title">Ask SAHAYA.</div><div class="stage-muted">Speak naturally. No need to search through menus.</div><div class="stage-panel">YOUR QUESTION<strong>“When did Anu visit?”</strong></div><div class="stage-panel" style="background:#f1f7f4;border-color:#dcefe4">SAHAYA'S RESPONSE<strong>“Anu visited you this afternoon.”</strong><span>Based on your confirmed memory · Today</span></div><span class="memory-chip">Contextual recall</span><span class="memory-chip">Grounded response</span>`
+  },
+  {
+    status:'STEP 04 / 04',
+    caption:"Daily support stays gentle, clear and under the user’s control.",
+    content:`<div class="stage-screen-title">Your day, at a glance.</div><div class="stage-muted">A calm overview of what is coming up.</div><div class="stage-panel">TODAY'S PLAN<strong>Morning walk <span style="float:right;color:#5a79d8">Done</span></strong><span>Family call · 4:00 PM</span><br><span>Evening routine · 7:00 PM</span></div><div class="stage-panel" style="background:#f5f1ff;border-color:#e8e0ff">CAREGIVER CONNECTION<strong>Selected updates can be shared</strong><span>Only with permission and authorised access.</span></div><span class="memory-chip">Gentle reminders</span><span class="memory-chip">User control</span>`
+  }
+];
+let activeWalkthroughStep = 0;
+function showWalkthroughStep(index){
+  activeWalkthroughStep = Math.max(0,Math.min(3,index));
+  const step = walkthrough[activeWalkthroughStep];
+  document.getElementById('stageStatus').textContent = step.status;
+  document.getElementById('stageCaption').textContent = step.caption;
+  document.getElementById('stageContent').innerHTML = step.content;
+  document.getElementById('stageProgress').style.width = ((activeWalkthroughStep+1)*25)+'%';
+  document.querySelectorAll('.flow-step').forEach((button,i)=>{
+    button.classList.toggle('active',i===activeWalkthroughStep);
+    button.setAttribute('aria-current',i===activeWalkthroughStep?'step':'false');
+  });
+  document.getElementById('prevStep').disabled = activeWalkthroughStep===0;
+  document.getElementById('nextStep').textContent = activeWalkthroughStep===3?'Restart demo ↻':'Next step →';
+}
+document.querySelectorAll('.flow-step').forEach(button=>button.addEventListener('click',()=>showWalkthroughStep(Number(button.dataset.step))));
+document.getElementById('prevStep').addEventListener('click',()=>showWalkthroughStep(activeWalkthroughStep-1));
+document.getElementById('nextStep').addEventListener('click',()=>showWalkthroughStep(activeWalkthroughStep===3?0:activeWalkthroughStep+1));
+
+
+const workflowStages = [
+ {icon:'✦',title:'User onboarding and personalisation',description:"SAHAYA begins by creating a personal space shaped around the user's preferences, important relationships, routines and privacy choices.",tags:['Profile setup','Language & voice','Family contacts','Consent'],output:'A personalised profile and permission settings that form the foundation for trusted assistance.'},
+ {icon:'◉',title:'Memory capture',description:'The user can save meaningful information through voice, text, camera or an authorised caregiver. Speech is converted to text when needed, and the original source is retained.',tags:['Voice input','Text notes','Camera','Caregiver input'],output:'A memory candidate with its source and context, ready for review.'},
+ {icon:'✧',title:'AI understanding and extraction',description:'Gemini interprets the submitted information and identifies relevant people, places, dates, events and activities. Uncertain details remain unconfirmed until reviewed.',tags:['Speech-to-text','Gemini','Entity extraction','User review'],output:'A structured memory candidate with extracted context and a clear confirmation state.'},
+ {icon:'⌘',title:'Personal Cognitive Memory Engine',description:'The engine connects confirmed details instead of leaving them as isolated notes. A person can link to a family relationship, a visit event, a date and a familiar place.',tags:['Memory graph','Relationships','Events','Routines'],output:'An interconnected personal memory structure that supports richer contextual recall.'},
+ {icon:'▤',title:'Memory storage and synchronisation',description:'Approved records are stored with metadata such as source, timestamp, memory type, related entities, confirmation status and privacy permissions.',tags:['Firestore','Vector index','Local database','Cloud Storage'],output:'A traceable memory record available to the appropriate online and offline services.'},
+ {icon:'⌕',title:'Contextual memory retrieval',description:'When the user asks a question, SAHAYA searches structured records and semantic matches, checks confirmation status and generates an answer grounded in retrieved evidence.',tags:['Natural language','Semantic search','Evidence check','Voice response'],output:'A personalised answer—or a clear explanation when no confirmed memory is available.'},
+ {icon:'☼',title:'Daily assistance and timeline',description:'SAHAYA organises saved events into a timeline, summarises the day and offers gentle routine prompts based on repeated, approved patterns.',tags:['Personal timeline','Daily briefing','Routine intelligence','Reminders'],output:'Timely, practical support without assuming an activity happened or was missed.'},
+ {icon:'↻',title:'Continuous learning and caregiver connection',description:'Users can correct memories, refine routines and approve caregiver contributions. Sharing remains permission-based, with changes traceable and synchronised.',tags:['User corrections','Approved updates','Access control','Sync'],output:'A memory profile that improves through verified updates while keeping the user in control.'}
+];
+let activeWorkflow = 0;
+function renderWorkflow(index){
+ activeWorkflow = Math.max(0,Math.min(workflowStages.length-1,index));
+ const s = workflowStages[activeWorkflow];
+ const detail = document.getElementById('workflowDetail');
+ detail.classList.remove('workflow-enter'); void detail.offsetWidth; detail.classList.add('workflow-enter');
+ document.getElementById('workflowStage').textContent = `STAGE ${String(activeWorkflow+1).padStart(2,'0')} / 08`;
+ document.getElementById('workflowSymbol').textContent = s.icon;
+ document.getElementById('workflowTitle').textContent = s.title;
+ document.getElementById('workflowDescription').textContent = s.description;
+ document.getElementById('workflowOutput').textContent = s.output;
+ document.getElementById('workflowTags').innerHTML = s.tags.map(tag=>`<span>${tag}</span>`).join('');
+ document.getElementById('workflowProgress').style.width = `${(activeWorkflow+1)/8*100}%`;
+ document.getElementById('workflowCount').textContent = `${String(activeWorkflow+1).padStart(2,'0')} / 08`;
+ document.getElementById('workflowPrev').disabled = activeWorkflow===0;
+ document.getElementById('workflowNext').textContent = activeWorkflow===7?'Restart journey ↻':'Next stage →';
+ document.querySelectorAll('.workflow-item').forEach((button,i)=>{
+   button.classList.toggle('active',i===activeWorkflow);
+   button.setAttribute('aria-current',i===activeWorkflow?'step':'false');
+ });
+}
+document.querySelectorAll('.workflow-item').forEach(button=>button.addEventListener('click',()=>renderWorkflow(Number(button.dataset.workflow))));
+document.getElementById('workflowPrev').addEventListener('click',()=>renderWorkflow(activeWorkflow-1));
+document.getElementById('workflowNext').addEventListener('click',()=>renderWorkflow(activeWorkflow===7?0:activeWorkflow+1));
+
+</script>
+</body></html>
